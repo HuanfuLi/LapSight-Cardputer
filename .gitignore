@@ -1,0 +1,28 @@
+# Arduino / ESP32 build output
+build/
+out/
+*.bin
+*.elf
+*.hex
+*.map
+*.uf2
+*.partitions.bin
+*.bootloader.bin
+*.merged.bin
+
+# Cloned third-party dependency trees
+lib_deps/
+
+# Wokwi local state
+.wokwi/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Logs and captures
+*.log
+*.csv

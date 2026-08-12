@@ -1,0 +1,6 @@
+M5Cardputer 1.1.1 (shared with ../cardputer_companion_starter/lib_deps)
+M5Unified 0.2.19 (shared with ../cardputer_companion_starter/lib_deps)
+M5GFX 0.2.26 (shared with ../cardputer_companion_starter/lib_deps)
+TinyGPSPlus 1.1.0 (shared with ../cardputer_companion_starter/lib_deps)
+# SPI and SD are provided by the ESP32 Arduino core.
+# BLE (Nordic UART server) is provided by the ESP32 Arduino core.

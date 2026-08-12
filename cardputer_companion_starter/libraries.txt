@@ -1,0 +1,7 @@
+M5Cardputer 1.1.1 (https://github.com/m5stack/M5Cardputer, in lib_deps)
+M5Unified 0.2.19 (https://github.com/m5stack/M5Unified, in lib_deps)
+M5GFX 0.2.26 (https://github.com/m5stack/M5GFX, in lib_deps)
+TinyGPSPlus 1.1.0 (https://github.com/mikalhart/TinyGPSPlus, in lib_deps)
+# SPI and SD are provided by the ESP32 Arduino core.
+# BLE (Nordic UART server) is provided by the ESP32 Arduino core.
+# All deps are cloned into lib_deps/ by fetch_libs.ps1 and are gitignored.
